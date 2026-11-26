@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" role="img">
+<title>Synthesized single-note melody: 18 detected notes</title>
+<rect width="800" height="240" fill="#131620"/>
+<path d="M45 215.00 H790" stroke="#2b3145"/>
+<text x="8" y="219.00" fill="#cbd5e1" font-size="10">58</text>
+<path d="M45 205.75 H790" stroke="#2b3145"/>
+<text x="8" y="209.75" fill="#cbd5e1" font-size="10">59</text>
+<path d="M45 196.50 H790" stroke="#2b3145"/>
+<text x="8" y="200.50" fill="#cbd5e1" font-size="10">60</text>
+<path d="M45 187.25 H790" stroke="#2b3145"/>
+<text x="8" y="191.25" fill="#cbd5e1" font-size="10">61</text>
+<path d="M45 178.00 H790" stroke="#2b3145"/>
+<text x="8" y="182.00" fill="#cbd5e1" font-size="10">62</text>
+<path d="M45 168.75 H790" stroke="#2b3145"/>
+<text x="8" y="172.75" fill="#cbd5e1" font-size="10">63</text>
+<path d="M45 159.50 H790" stroke="#2b3145"/>
+<text x="8" y="163.50" fill="#cbd5e1" font-size="10">64</text>
+<path d="M45 150.25 H790" stroke="#2b3145"/>
+<text x="8" y="154.25" fill="#cbd5e1" font-size="10">65</text>
+<path d="M45 141.00 H790" stroke="#2b3145"/>
+<text x="8" y="145.00" fill="#cbd5e1" font-size="10">66</text>
+<path d="M45 131.75 H790" stroke="#2b3145"/>
+<text x="8" y="135.75" fill="#cbd5e1" font-size="10">67</text>
+<path d="M45 122.50 H790" stroke="#2b3145"/>
+<text x="8" y="126.50" fill="#cbd5e1" font-size="10">68</text>
+<path d="M45 113.25 H790" stroke="#2b3145"/>
+<text x="8" y="117.25" fill="#cbd5e1" font-size="10">69</text>
+<path d="M45 104.00 H790" stroke="#2b3145"/>
+<text x="8" y="108.00" fill="#cbd5e1" font-size="10">70</text>
+<path d="M45 94.75 H790" stroke="#2b3145"/>
+<text x="8" y="98.75" fill="#cbd5e1" font-size="10">71</text>
+<path d="M45 85.50 H790" stroke="#2b3145"/>
+<text x="8" y="89.50" fill="#cbd5e1" font-size="10">72</text>
+<path d="M45 76.25 H790" stroke="#2b3145"/>
+<text x="8" y="80.25" fill="#cbd5e1" font-size="10">73</text>
+<path d="M45 67.00 H790" stroke="#2b3145"/>
+<text x="8" y="71.00" fill="#cbd5e1" font-size="10">74</text>
+<path d="M45 57.75 H790" stroke="#2b3145"/>
+<text x="8" y="61.75" fill="#cbd5e1" font-size="10">75</text>
+<path d="M45 48.50 H790" stroke="#2b3145"/>
+<text x="8" y="52.50" fill="#cbd5e1" font-size="10">76</text>
+<path d="M45 39.25 H790" stroke="#2b3145"/>
+<text x="8" y="43.25" fill="#cbd5e1" font-size="10">77</text>
+<path d="M45 30.00 H790" stroke="#2b3145"/>
+<text x="8" y="34.00" fill="#cbd5e1" font-size="10">78</text>
+<path d="M45.00 25 V220" stroke="#2b3145"/>
+<text x="45.00" y="15" fill="#cbd5e1" font-size="11">0s</text>
+<path d="M136.98 25 V220" stroke="#2b3145"/>
+<text x="136.98" y="15" fill="#cbd5e1" font-size="11">1s</text>
+<path d="M228.95 25 V220" stroke="#2b3145"/>
+<text x="228.95" y="15" fill="#cbd5e1" font-size="11">2s</text>
+<path d="M320.93 25 V220" stroke="#2b3145"/>
+<text x="320.93" y="15" fill="#cbd5e1" font-size="11">3s</text>
+<path d="M412.90 25 V220" stroke="#2b3145"/>
+<text x="412.90" y="15" fill="#cbd5e1" font-size="11">4s</text>
+<path d="M504.88 25 V220" stroke="#2b3145"/>
+<text x="504.88" y="15" fill="#cbd5e1" font-size="11">5s</text>
+<path d="M596.85 25 V220" stroke="#2b3145"/>
+<text x="596.85" y="15" fill="#cbd5e1" font-size="11">6s</text>
+<path d="M688.83 25 V220" stroke="#2b3145"/>
+<text x="688.83" y="15" fill="#cbd5e1" font-size="11">7s</text>
+<path d="M780.80 25 V220" stroke="#2b3145"/>
+<text x="780.80" y="15" fill="#cbd5e1" font-size="11">8s</text>
+<rect x="55.68" y="156.50" width="33.10" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="100.53" y="128.75" width="22.42" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="122.95" y="128.75" width="12.81" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="147.51" y="110.25" width="53.39" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="220.12" y="128.75" width="16.14" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="242.67" y="156.50" width="20.29" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="262.96" y="156.50" width="12.81" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="288.58" y="175.00" width="34.17" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="335.57" y="193.50" width="65.14" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="429.66" y="156.50" width="32.03" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="475.57" y="128.75" width="21.36" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="496.93" y="128.75" width="12.81" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="523.62" y="82.50" width="52.32" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="593.03" y="91.75" width="17.20" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="615.58" y="110.25" width="35.24" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="663.63" y="128.75" width="33.10" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="709.55" y="156.50" width="64.07" height="6" rx="2" fill="#a5b4fc"/>
+<rect x="710.61" y="45.50" width="9.61" height="6" rx="2" fill="#a5b4fc"/>
+<text x="8" y="237" fill="#cbd5e1" font-size="10">MIDI pitch</text>
+</svg>
